@@ -1,0 +1,19 @@
+# Digital Clock using Verilog
+
+## Description
+A simple 24-hour digital clock implemented using Verilog HDL.
+
+## Features
+- Displays Hours, Minutes and Seconds
+- 24-hour format
+- Reset function
+- Automatic time increment
+
+## Software Required
+- Xilinx Vivado / ISE
+- ModelSim
+
+## Files
+- digital_clock.v
+- digital_clock_tb.v
+- README.md

@@ -1,0 +1,9 @@
+| Time           | Hours | Minutes | Seconds |
+| -------------- | ----: | ------: | ------: |
+| Reset          |    00 |      00 |      00 |
+| After 1 sec    |    00 |      00 |      01 |
+| After 10 sec   |    00 |      00 |      10 |
+| After 59 sec   |    00 |      00 |      59 |
+| After 60 sec   |    00 |      01 |      00 |
+| After 1 hour   |    01 |      00 |      00 |
+| After 24 hours |    00 |      00 |      00 |
